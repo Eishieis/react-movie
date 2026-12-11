@@ -1,4 +1,3 @@
-
 function Header() {
     return (
         <header style={{
@@ -39,7 +38,7 @@ function Header() {
                     textTransform: "uppercase",
                     opacity: "0.9"
                 }}>
-                    A film collection for Movie Lovers 
+                    A film collection for Movie Lovers
                 </p>
             </div>
         </header>
